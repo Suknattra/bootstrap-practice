@@ -5,10 +5,10 @@ Only for features NOT provided by Bootstrap 5
 
 /* 1. Brand color variables (Bootstrap has no coffee palette) */ 
 :root { 
- --coffee-dark: #2c1e16; 
- --coffee-brown: #6f4e37; 
- --coffee-gold: #d9a05b; 
- --coffee-gold-hover: #c78d46; 
+ --coffee-dark: #14324f; 
+ --coffee-brown: #3e7cb1; 
+ --coffee-gold: #8ecae6; 
+ --coffee-gold-hover: #6fb3d9; 
 }
 
 /* 2. Offset anchor jumps so the sticky navbar doesn't cover headings */ 
